@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KoopeX Store & SEO Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <span class="logo-badge">K</span>
+          <div>
+            <h1>KoopeX Inspector</h1>
+            <p id="domain-label" class="subtitle">Analyzing active tab...</p>
+          </div>
+        </div>
+        <button id="refresh-btn" class="btn-ghost" title="Re-scan page">↻</button>
+      </header>
+
+      <main id="content" class="content">
+        <div id="loading" class="card">Scanning page signals...</div>
+        <div id="error-box" class="card error hidden"></div>
+
+        <div id="results" class="hidden">
+          <section class="card">
+            <div class="row-between">
+              <span class="label">Platform</span>
+              <span id="platform-badge" class="pill pill-blue">-</span>
+            </div>
+            <div class="row-between">
+              <span class="label">Shopify Theme</span>
+              <span id="theme-value" class="value">-</span>
+            </div>
+            <div class="row-between">
+              <span class="label">Currency</span>
+              <span id="currency-value" class="value">-</span>
+            </div>
+          </section>
+
+          <section class="card">
+            <h2>Apps &amp; Tools (<span id="apps-count">0</span>)</h2>
+            <div id="apps-list" class="tags"></div>
+          </section>
+
+          <section class="card">
+            <h2>Pixels &amp; Payments</h2>
+            <div id="pixels-list" class="tags"></div>
+            <div id="payments-list" class="tags" style="margin-top: 6px;"></div>
+          </section>
+
+          <section class="card">
+            <h2>SEO &amp; GEO Signals</h2>
+            <div class="row-between">
+              <span class="label">Title length</span>
+              <span id="title-len" class="value">-</span>
+            </div>
+            <div class="row-between">
+              <span class="label">JSON-LD</span>
+              <span id="jsonld-value" class="value">-</span>
+            </div>
+            <div class="row-between">
+              <span class="label">Canonical &amp; OG</span>
+              <span id="seo-flags" class="value">-</span>
+            </div>
+          </section>
+
+          <div class="actions">
+            <button id="copy-json-btn" class="btn-primary">Copy JSON Report</button>
+            <button id="copy-md-btn" class="btn-secondary">Copy Markdown</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <a href="https://apps.shopify.com/koopex-trust-badges" target="_blank" rel="noreferrer">
+          KoopeX Trust Badges
+        </a>
+        <span>·</span>
+        <a href="https://koopex-trust-badges-production.up.railway.app/showcase" target="_blank" rel="noreferrer">
+          Live Demo
+        </a>
+      </footer>
+    </div>
+    <script type="module" src="dist/popup.js"></script>
+  </body>
+</html>

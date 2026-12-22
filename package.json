@@ -1,0 +1,17 @@
+{
+  "name": "koopex-edge-ecom-inspector",
+  "version": "1.0.0",
+  "description": "Microsoft Edge & Chrome Manifest V3 Extension: Store Tech Stack, Shopify Apps, Pixels & GEO/SEO Inspector",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node scripts/package-zip.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
